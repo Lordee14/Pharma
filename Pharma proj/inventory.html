@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PharmaCare | Inventory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header + Navbar -->
+  <header class="site-header">
+    <div class="container header-grid">
+
+      <div class="brand">
+        <img
+          src="assets/images/logo.png.png"
+          alt="PharmaCare Logo"
+          class="logo-img"
+        />
+
+        <div class="brand-text">
+          <h1 class="brand-name">PharmaCare</h1>
+          <p class="brand-tag">Your Health, Our Commitment</p>
+        </div>
+      </div>
+
+      <nav class="navbar" aria-label="Main Navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="inventory.html">Inventory</a>
+        <a class="nav-link" href="expiry.html">Expiry Alert</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <h2 class="page-title">Inventory</h2>
+        <p class="muted">
+          Medicines list with category, stock status, and expiry date (DD-MM-YYYY).
+        </p>
+      </div>
+    </section>
+
+    <!-- Inventory -->
+    <section class="section">
+      <div class="container">
+        <div class="inventory-grid">
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Paracetamol 500mg" />
+            <div class="med-head">
+              <h3 class="med-name">Paracetamol 500mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Pain Relief</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 18-11-2027</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Ibuprofen 400mg" />
+            <div class="med-head">
+              <h3 class="med-name">Ibuprofen 400mg</h3>
+              <span class="status out-stock">Out of Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Pain Relief</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 05-09-2026</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Diclofenac Gel" />
+            <div class="med-head">
+              <h3 class="med-name">Diclofenac Gel</h3>
+              <span class="status out-stock">Out of Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Pain Relief</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 27-02-2027</p>
+          </article>
+
+          <!-- EXPIRED -->
+          <article class="med-card expired">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Amoxicillin 500mg" />
+            <div class="med-head">
+              <h3 class="med-name">Amoxicillin 500mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Antibiotic</p>
+            <p class="med-meta">
+              <span class="label">Expiry:</span>
+              <span class="strike">10-03-2024</span>
+            </p>
+            <p class="expired-note">⚠️ Expired</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Azithromycin 250mg" />
+            <div class="med-head">
+              <h3 class="med-name">Azithromycin 250mg</h3>
+              <span class="status out-stock">Out of Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Antibiotic</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 09-10-2026</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Cephalexin 500mg" />
+            <div class="med-head">
+              <h3 class="med-name">Cephalexin 500mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Antibiotic</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 14-04-2027</p>
+          </article>
+
+          <!-- EXPIRED -->
+          <article class="med-card expired">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Cetirizine 10mg" />
+            <div class="med-head">
+              <h3 class="med-name">Cetirizine 10mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Allergy</p>
+            <p class="med-meta">
+              <span class="label">Expiry:</span>
+              <span class="strike">14-06-2024</span>
+            </p>
+            <p class="expired-note">⚠️ Expired</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Loratadine 10mg" />
+            <div class="med-head">
+              <h3 class="med-name">Loratadine 10mg</h3>
+              <span class="status out-stock">Out of Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Allergy</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 30-10-2026</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Salbutamol Inhaler" />
+            <div class="med-head">
+              <h3 class="med-name">Salbutamol Inhaler</h3>
+              <span class="status out-stock">Out of Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Respiratory</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 12-12-2026</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Omeprazole 20mg" />
+            <div class="med-head">
+              <h3 class="med-name">Omeprazole 20mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Gastrointestinal</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 02-02-2027</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Metformin 500mg" />
+            <div class="med-head">
+              <h3 class="med-name">Metformin 500mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Diabetes</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 11-12-2027</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Insulin Rapid Acting" />
+            <div class="med-head">
+              <h3 class="med-name">Insulin (Rapid-Acting)</h3>
+              <span class="status out-stock">Out of Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Diabetes</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 03-04-2026</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Amlodipine 5mg" />
+            <div class="med-head">
+              <h3 class="med-name">Amlodipine 5mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Blood Pressure</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 16-05-2027</p>
+          </article>
+
+          <article class="med-card">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Losartan 50mg" />
+            <div class="med-head">
+              <h3 class="med-name">Losartan 50mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Blood Pressure</p>
+            <p class="med-meta"><span class="label">Expiry:</span> 28-07-2026</p>
+          </article>
+
+          <!-- EXPIRED -->
+          <article class="med-card expired">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Vitamin C 1000mg" />
+            <div class="med-head">
+              <h3 class="med-name">Vitamin C 1000mg</h3>
+              <span class="status in-stock">In Stock</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Supplements</p>
+            <p class="med-meta">
+              <span class="label">Expiry:</span>
+              <span class="strike">01-01-2025</span>
+            </p>
+            <p class="expired-note">⚠️ Expired</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2025 PharmaCare Pharmacy. All rights reserved.</p>
+      <p class="muted">Made by Ahmed Alnajjar — تم بواسطة أحمد النجار</p>
+    </div>
+  </footer>
+
+</body>
+</html>

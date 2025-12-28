@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PharmaCare | Expiry Alert</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+       <img
+  src="assets/images/logo.png.png"
+  alt="PharmaCare Logo"
+  class="logo-img"
+/>
+
+        <div class="brand-text">
+          <h1 class="brand-name">PharmaCare</h1>
+          <p class="brand-tag">Your Health, Our Commitment</p>
+        </div>
+      </div>
+
+      <nav class="navbar" aria-label="Main Navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="inventory.html">Inventory</a>
+        <a class="nav-link active" href="expiry.html">Expiry Alert</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero danger-hero">
+      <div class="container">
+        <h2 class="page-title">Expired Medicines Alert</h2>
+        <p class="muted">Manually marked items (Front-End only). Remove from shelf and do not dispense.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="inventory-grid">
+
+          <article class="med-card expired expired-strong">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Amoxicillin 500mg" />
+            <div class="med-head">
+              <h3 class="med-name">Amoxicillin 500mg</h3>
+              <span class="status expired-status">Expired</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Antibiotic</p>
+            <p class="med-meta"><span class="label">Expiry:</span> <span class="strike">10-03-2024</span></p>
+            <p class="expired-note">⚠️ Do not dispense. Remove from shelf.</p>
+          </article>
+
+          <article class="med-card expired expired-strong">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Cetirizine 10mg" />
+            <div class="med-head">
+              <h3 class="med-name">Cetirizine 10mg</h3>
+              <span class="status expired-status">Expired</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Allergy</p>
+            <p class="med-meta"><span class="label">Expiry:</span> <span class="strike">14-06-2024</span></p>
+            <p class="expired-note">⚠️ Stop selling and dispose safely.</p>
+          </article>
+
+          <article class="med-card expired expired-strong">
+            <img class="med-img" src="assets/images/paracetamol.png" alt="Vitamin C 1000mg" />
+            <div class="med-head">
+              <h3 class="med-name">Vitamin C 1000mg</h3>
+              <span class="status expired-status">Expired</span>
+            </div>
+            <p class="med-meta"><span class="label">Category:</span> Supplements</p>
+            <p class="med-meta"><span class="label">Expiry:</span> <span class="strike">01-01-2025</span></p>
+            <p class="expired-note">⚠️ Do not sell. Follow disposal policy.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2025 PharmaCare Pharmacy. All rights reserved.</p>
+      <p class="muted">Made by Ahmed Alnajjar — تم بواسطة أحمد النجار</p>
+    </div>
+  </footer>
+
+</body>
+</html>
